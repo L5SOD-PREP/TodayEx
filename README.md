@@ -1,4 +1,4 @@
-# SwiftWheels - Vehicle Reservation and Rental System
+# Vehicle Reservation and Rental System
 
 A full-stack web application for managing vehicle reservations and rentals. Built with React, Node.js, Express, and MySQL.
 
